@@ -106,3 +106,4 @@ namespace WindowsFormsApp1
         }
     }
 }
+// Класс MusicCollectionForm - версия 1.0
